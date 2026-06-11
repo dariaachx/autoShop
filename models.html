@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Browse Mercedes-Benz luxury models — S-Class, EQS, G-Class, and more."/>
+  <title>Models | Mercedes-Benz Luxury Showroom</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-models">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link skip-nav" href="#main-nav">Skip to navigation</a>
+
+<nav id="main-nav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Mercedes<span>-Benz</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="models.html" aria-current="page">Models</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="voiceBtn" type="button" aria-label="Read page aloud">
+            <i class="bi bi-volume-up" aria-hidden="true"></i> Read Aloud
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="stopVoiceBtn" type="button" aria-label="Stop voice narration">
+            <i class="bi bi-stop-circle" aria-hidden="true"></i> Stop
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-gold" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+            <span data-theme-icon aria-hidden="true">🌙</span> Theme
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <h1>Luxury <span>Collection</span></h1>
+    <p>Explore our flagship models, each engineered for comfort, performance, and inclusive driving experiences.</p>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section aria-labelledby="models-heading">
+  <div class="container">
+
+    <h2 id="models-heading" class="section-title">Our Models</h2>
+    <p class="section-subtitle">Each vehicle includes detailed descriptions and keyboard-accessible information panels.</p>
+
+    <div class="row g-4">
+
+      <div class="col-lg-4">
+        <article class="car-card">
+          <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1400&auto=format&fit=crop" alt="Mercedes-Benz S-Class luxury sedan in silver">
+          <div class="card-body-custom">
+            <div class="d-flex justify-content-between mb-2 flex-wrap gap-2">
+              <h3>S-Class</h3>
+              <span class="price">From $109,900</span>
+            </div>
+
+            <p>The pinnacle of luxury and intelligent driving technologies.</p>
+
+            <button class="btn btn-gold" type="button" data-bs-toggle="modal" data-bs-target="#sClassModal">
+              Learn More
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-4">
+        <article class="car-card">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1400&auto=format&fit=crop" alt="Mercedes-Benz EQS electric vehicle">
+          <div class="card-body-custom">
+            <div class="d-flex justify-content-between mb-2 flex-wrap gap-2">
+              <h3>EQS</h3>
+              <span class="price">From $104,400</span>
+            </div>
+
+            <p>Futuristic electric mobility with innovative digital systems.</p>
+
+            <button class="btn btn-gold" type="button" data-bs-toggle="modal" data-bs-target="#eqsModal">
+              Learn More
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-4">
+        <article class="car-card">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1400&auto=format&fit=crop" alt="Mercedes-Benz G-Class SUV">
+          <div class="card-body-custom">
+            <div class="d-flex justify-content-between mb-2 flex-wrap gap-2">
+              <h3>G-Class</h3>
+              <span class="price">From $139,900</span>
+            </div>
+
+            <p>Legendary SUV designed for performance and elegance.</p>
+
+            <button class="btn btn-gold" type="button" data-bs-toggle="modal" data-bs-target="#gClassModal">
+              Learn More
+            </button>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <p class="text-center mt-5">
+      <a href="contact.html" class="btn btn-outline-gold">Schedule a test drive</a>
+    </p>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p class="footer-brand">Mercedes<span>-Benz</span></p>
+    <p class="footer-tagline">Luxury accessible to everyone</p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="models.html" aria-current="page">Models</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-copy">© 2026 Mercedes-Benz Luxury Accessible Showroom</p>
+  </div>
+</footer>
+
+<div class="modal fade" id="sClassModal" tabindex="-1" aria-labelledby="sClassModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-themed border border-secondary rounded-5">
+
+      <div class="modal-header border-secondary">
+        <h2 class="modal-title h5" id="sClassModalLabel">Mercedes-Benz S-Class</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <img
+          src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1400&auto=format&fit=crop"
+          class="img-fluid rounded-4 mb-4"
+          alt="Mercedes-Benz S-Class exterior"
+        >
+        <p>
+          Luxury sedan with intelligent driving systems, premium comfort,
+          and advanced safety — including adaptive cruise control and
+          driver-assistance features accessible via voice and touch.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="eqsModal" tabindex="-1" aria-labelledby="eqsModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-themed border border-secondary rounded-5">
+      <div class="modal-header border-secondary">
+        <h2 class="modal-title h5" id="eqsModalLabel">Mercedes-Benz EQS</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img
+          src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1400&auto=format&fit=crop"
+          class="img-fluid rounded-4 mb-4"
+          alt="Mercedes-Benz EQS electric sedan"
+        >
+        <p>
+          All-electric flagship with Hyperscreen display, whisper-quiet cabin,
+          and up to 350 miles of range — designed for sustainable luxury.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="gClassModal" tabindex="-1" aria-labelledby="gClassModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content modal-themed border border-secondary rounded-5">
+      <div class="modal-header border-secondary">
+        <h2 class="modal-title h5" id="gClassModalLabel">Mercedes-Benz G-Class</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img
+          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1400&auto=format&fit=crop"
+          class="img-fluid rounded-4 mb-4"
+          alt="Mercedes-Benz G-Class SUV"
+        >
+        <p>
+          Iconic off-road capability meets refined interior craftsmanship.
+          Three locking differentials and a hand-built AMG engine option available.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

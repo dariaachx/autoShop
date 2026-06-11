@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Contact Mercedes-Benz — book a test drive, ask a question, or request accessibility assistance."/>
+  <title>Contact | Mercedes-Benz Luxury Showroom</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-contact">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link skip-nav" href="#main-nav">Skip to navigation</a>
+
+<nav id="main-nav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Mercedes<span>-Benz</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="models.html">Models</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="voiceBtn" type="button" aria-label="Read page aloud">
+            <i class="bi bi-volume-up" aria-hidden="true"></i> Read Aloud
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="stopVoiceBtn" type="button" aria-label="Stop voice narration">
+            <i class="bi bi-stop-circle" aria-hidden="true"></i> Stop
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-gold" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+            <span data-theme-icon aria-hidden="true">🌙</span> Theme
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <h1>Contact <span>Us</span></h1>
+    <p>Book a test drive, ask about a model, or tell us how we can make your visit more comfortable.</p>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section aria-labelledby="contact-heading">
+  <div class="container">
+
+    <h2 id="contact-heading" class="section-title">Send a Message</h2>
+    <p class="section-subtitle">All fields marked with an asterisk are required. We respond within one business day.</p>
+
+    <div class="row justify-content-center g-5">
+
+      <div class="col-lg-4">
+        <aside class="contact-info" aria-label="Contact information">
+          <h3>Get in touch</h3>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+18003676374">1-800-FOR-MERCEDES</a></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:showroom@mercedes.example">showroom@mercedes.example</a></li>
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i> 123 Luxury Drive, Beverly Hills, CA</li>
+          </ul>
+          <p class="mt-4">
+            Need accessibility support? Mention your requirements in the message field —
+            we offer sign-language interpreters, wheelchair-accessible test drives, and more.
+          </p>
+        </aside>
+      </div>
+
+      <div class="col-lg-8">
+        <div class="contact-box">
+
+          <form id="contactForm" aria-label="Contact form" novalidate>
+
+            <div class="row">
+              <div class="col-md-6">
+                <label for="name">Full Name <span class="text-danger" aria-label="required">*</span></label>
+                <input id="name" name="name" type="text" class="form-control" required autocomplete="name">
+              </div>
+
+              <div class="col-md-6">
+                <label for="email">Email Address <span class="text-danger" aria-label="required">*</span></label>
+                <input id="email" name="email" type="email" class="form-control" required autocomplete="email">
+              </div>
+            </div>
+
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" class="form-control">
+              <option value="test-drive">Book a test drive</option>
+              <option value="model-inquiry">Model inquiry</option>
+              <option value="accessibility">Accessibility assistance</option>
+              <option value="general">General question</option>
+            </select>
+
+            <label for="message">Your Message <span class="text-danger" aria-label="required">*</span></label>
+            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-gold w-100 mt-3">
+              Send Message
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p class="footer-brand">Mercedes<span>-Benz</span></p>
+    <p class="footer-tagline">Luxury accessible to everyone</p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="models.html">Models</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <p class="footer-copy">© 2026 Mercedes-Benz Luxury Accessible Showroom</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

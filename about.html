@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="About Mercedes-Benz — innovation, elegance, safety, and accessible luxury for every driver."/>
+  <title>About | Mercedes-Benz Luxury Showroom</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-about">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link skip-nav" href="#main-nav">Skip to navigation</a>
+
+<nav id="main-nav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Mercedes<span>-Benz</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="models.html">Models</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="voiceBtn" type="button" aria-label="Read page aloud">
+            <i class="bi bi-volume-up" aria-hidden="true"></i> Read Aloud
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="stopVoiceBtn" type="button" aria-label="Stop voice narration">
+            <i class="bi bi-stop-circle" aria-hidden="true"></i> Stop
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-gold" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+            <span data-theme-icon aria-hidden="true">🌙</span> Theme
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <h1>About <span>Mercedes-Benz</span></h1>
+    <p>Over a century of engineering excellence, reimagined for an inclusive digital showroom.</p>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section aria-labelledby="about-heading">
+  <div class="container">
+
+    <h2 id="about-heading" class="section-title">Our Story</h2>
+    <p class="section-subtitle">A legacy of excellence, redesigned so every guest feels seen and supported.</p>
+
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-6">
+        <div class="about-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=80&w=1600&auto=format&fit=crop"
+            alt="Mercedes-Benz showroom interior with vehicles on display"
+          >
+        </div>
+      </div>
+
+      <div class="col-lg-6 content-block">
+        <h3>Luxury Without Limits</h3>
+
+        <p>
+          Mercedes-Benz combines innovation, elegance, safety, and accessibility
+          into one premium experience. We believe luxury should be enjoyed by everyone —
+          regardless of ability, device, or preferred way of interacting with technology.
+        </p>
+
+        <p>
+          This showroom demonstrates our commitment to inclusive design: from
+          wheelchair-accessible physical spaces to a website that works with
+          screen readers, keyboards, and voice narration.
+        </p>
+
+        <ul class="list-group inclusive-list">
+          <li class="list-group-item"><span aria-hidden="true">✔</span> WCAG-inspired accessible layout</li>
+          <li class="list-group-item"><span aria-hidden="true">✔</span> Fully keyboard navigable</li>
+          <li class="list-group-item"><span aria-hidden="true">✔</span> Voice narration on every page</li>
+          <li class="list-group-item"><span aria-hidden="true">✔</span> High-readability typography</li>
+          <li class="list-group-item"><span aria-hidden="true">✔</span> Light and dark theme options</li>
+        </ul>
+
+        <a href="models.html" class="btn btn-gold mt-4">View our models</a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p class="footer-brand">Mercedes<span>-Benz</span></p>
+    <p class="footer-tagline">Luxury accessible to everyone</p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="models.html">Models</a>
+      <a href="services.html">Services</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-copy">© 2026 Mercedes-Benz Luxury Accessible Showroom</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Inclusive luxury services — accessibility, voice assistance, high contrast, and responsive design."/>
+  <title>Services | Mercedes-Benz Luxury Showroom</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-services">
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link skip-nav" href="#main-nav">Skip to navigation</a>
+
+<nav id="main-nav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Mercedes<span>-Benz</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="models.html">Models</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html" aria-current="page">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="voiceBtn" type="button" aria-label="Read page aloud">
+            <div class="icon-circle"><i class="bi bi-volume-up" aria-hidden="true"></i> Read Aloud
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-outline-gold" id="stopVoiceBtn" type="button" aria-label="Stop voice narration">
+            <div class="icon-circle"><i class="bi bi-stop-circle" aria-hidden="true"></i> Stop
+          </button>
+        </li>
+
+        <li class="nav-item ms-lg-2">
+          <button class="btn btn-gold" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+            <span data-theme-icon aria-hidden="true">🌙</span> Theme
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <h1>Inclusive <span>Luxury Features</span></h1>
+    <p>Every guest deserves a welcoming experience. Our digital showroom is built with accessibility at its core.</p>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section aria-labelledby="features-heading">
+  <div class="container">
+
+    <h2 id="features-heading" class="section-title">How We Include Everyone</h2>
+    <p class="section-subtitle">Tools and services that make our showroom welcoming for guests of all abilities.</p>
+
+    <div class="row g-4">
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-universal-access" aria-hidden="true"></i></div>
+          <h3>Accessibility</h3>
+          <p>Semantic HTML, ARIA labels, skip links, and keyboard navigation so screen-reader users can browse with confidence.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-volume-up" aria-hidden="true"></i></div>
+          <h3>Voice Assistant</h3>
+          <p>Listen to any page with one click. Natural narration with pause and stop controls on every screen.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-eye" aria-hidden="true"></i></div>
+          <h3>High Contrast</h3>
+          <p>Toggle between dark and light themes for improved readability and reduced eye strain.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-phone" aria-hidden="true"></i></div>
+          <h3>Responsive</h3>
+          <p>Optimized layouts for desktop, tablet, and mobile — touch-friendly controls with visible focus states.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-keyboard" aria-hidden="true"></i></div>
+          <h3>Keyboard Support</h3>
+          <p>Tab through menus, forms, and buttons without a mouse. Clear focus outlines on every interactive element.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-translate" aria-hidden="true"></i></div>
+          <h3>Plain Language</h3>
+          <p>Clear, concise copy so visitors of all reading levels can understand our models and services.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-person-wheelchair" aria-hidden="true"></i></div>
+          <h3>Showroom Access</h3>
+          <p>Our physical locations offer wheelchair-accessible entrances, seating, and test-drive accommodations on request.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="feature-box">
+          <div class="icon-circle"><i class="bi bi-heart" aria-hidden="true"></i></div>
+          <h3>Personal Assistance</h3>
+          <p>Dedicated staff available by phone, email, or in person to support guests with specific needs.</p>
+        </article>
+      </div>
+
+    </div>
+
+    <p class="text-center mt-5">
+      <a href="contact.html" class="btn btn-gold">Request assistance</a>
+    </p>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p class="footer-brand">Mercedes<span>-Benz</span></p>
+    <p class="footer-tagline">Luxury accessible to everyone</p>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="models.html">Models</a>
+      <a href="services.html" aria-current="page">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-copy">© 2026 Mercedes-Benz Luxury Accessible Showroom</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
